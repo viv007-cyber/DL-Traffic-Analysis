@@ -25,7 +25,7 @@ The project was developed as part of the AIMS Summer Project.
 - Vehicle speed estimation
 - Vehicle trajectory visualization
 - Congestion detection using DBSCAN clustering
-- Monocular depth estimation using MiDaS
+
 
 ---
 
@@ -201,15 +201,6 @@ DBSCAN clustering is applied on vehicle positions to identify:
 - Outlier vehicles
 
 ---
-
-### Depth Estimation
-
-MiDaS monocular depth estimation is integrated to estimate relative vehicle distances from a single RGB frame.
-
-This provides additional spatial awareness without requiring stereo cameras or LiDAR.
-
----
-
 ## Results
 
 | Model | Performance |
@@ -240,7 +231,6 @@ This provides additional spatial awareness without requiring stereo cameras or L
 - Deep SORT
 - Soft-NMS
 - DBSCAN
-- MiDaS
 
 ### Python Libraries
 
@@ -306,7 +296,6 @@ Key techniques implemented in this project are based on:
 - TridentNet
 - PANet
 - Deep SORT
-- MiDaS
 - Soft Non-Maximum Suppression
 
 For detailed citations, refer to the project report.
@@ -315,4 +304,4 @@ For detailed citations, refer to the project report.
 
 ## License
 
-This project is intended for academic and research purposes.
+Made by Vivaan Jain, Ridhwan Deshwal, Riddhi Sharma
