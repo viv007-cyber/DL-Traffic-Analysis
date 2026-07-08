@@ -241,11 +241,6 @@ DBSCAN clustering is applied on vehicle positions to identify:
 - scikit-learn
 - Matplotlib
 
----
-
-
-
----
 
 ## Future Improvements
 
