@@ -243,22 +243,7 @@ DBSCAN clustering is applied on vehicle positions to identify:
 
 ---
 
-## Repository Structure
 
-```
-.
-├── dataset/
-├── models/
-├── training/
-├── inference/
-├── tracking/
-├── traffic_analysis/
-├── utils/
-├── results/
-├── notebooks/
-├── requirements.txt
-└── README.md
-```
 
 ---
 
